@@ -1,0 +1,116 @@
+Create a modern, high-converting SMMA website for a local gym marketing agency.
+
+AGENCY DETAILS:
+- Agency Type: SMMA (Social Media Marketing Agency)
+- Niche: Local gyms & fitness studios
+- Target Market: Gym owners in India (city-based)
+- Goal of Website: Book discovery calls from gym owners
+- Tone: Professional, confident, simple, no hype, no fake promises
+- Style: Clean, minimal, premium, performance-focused
+- Theme: DARK THEME (black / charcoal background with subtle gradients)
+- Accent colors: Neon green or electric blue (fitness + growth vibe)
+
+BRAND POSITIONING:
+- We help local gyms get consistent walk-ins using Instagram + WhatsApp
+- No funnels, no buzzwords, no false income promises
+- Focus on real outcomes: leads, walk-ins, memberships
+- Simple, transparent, local-first approach
+
+WEBSITE STRUCTURE (ONE-PAGE SITE):
+
+1. HERO SECTION
+- Dark background with subtle gradient
+- Headline (bold, strong):
+  “Helping Local Gyms Get 15–30 New Walk-ins Every Month”
+- Subheadline:
+  “Using Instagram content & WhatsApp follow-ups — no ads, no long contracts.”
+- Primary CTA button:
+  “Book a Free 10-Min Call”
+- Secondary CTA:
+  “See How It Works”
+
+2. PROBLEM SECTION
+- Title:
+  “Why Most Gyms Struggle With Consistent Walk-ins”
+- Bullet points:
+  - Relying only on referrals
+  - Inconsistent Instagram posting
+  - No proper follow-up system
+  - Leads getting cold on WhatsApp
+- Use simple icons, not illustrations
+
+3. SOLUTION SECTION
+- Title:
+  “A Simple System That Brings Members In”
+- 3-step process:
+  Step 1: Instagram reels & posts that attract local fitness audience
+  Step 2: DM & WhatsApp follow-ups that convert interest into visits
+  Step 3: Simple tracking of leads & walk-ins
+- Keep language simple and business-owner friendly
+
+4. WHY US SECTION
+- Title:
+  “Why Gym Owners Choose Us”
+- Points:
+  - We work only with gyms
+  - Local market understanding
+  - No paid ads initially
+  - No long-term lock-in
+  - Clear monthly targets
+- No fake awards, no fake logos
+
+5. RESULTS / SOCIAL PROOF (PLACEHOLDER)
+- Title:
+  “Real Results. Real Gyms.”
+- Add placeholder cards:
+  - “Gym in [City]: +22 walk-ins in 30 days”
+  - “Local fitness studio: Consistent daily inquiries”
+- Mention:
+  “Individual results vary based on effort & location.”
+
+6. PRICING / OFFER SECTION
+- Title:
+  “Simple & Transparent Pricing”
+- Offer box:
+  - 30-day pilot program
+  - ₹10,000–₹15,000
+  - No long-term contracts
+- CTA:
+  “Check Availability in Your Area”
+
+7. CALL TO ACTION SECTION
+- Strong dark contrast
+- Headline:
+  “Let’s Bring More People Through Your Gym Doors”
+- CTA button:
+  “Book Free Strategy Call”
+
+8. FOOTER
+- Minimal footer
+- Text:
+  “Gym Growth Marketing – Helping Local Gyms Grow”
+- WhatsApp contact button
+- Instagram icon
+- City mention
+
+DESIGN REQUIREMENTS:
+- Dark UI (black / charcoal background)
+- Rounded cards
+- Smooth hover animations
+- Modern typography (Inter / Poppins / Montserrat)
+- Mobile-first responsive design
+- No stock photos of Lamborghinis or laptops
+- Optional subtle gym-related visuals (weights, silhouettes)
+
+TECHNICAL OUTPUT:
+- Generate clean HTML + CSS + basic JS
+OR
+- Generate a Framer/Webflow-ready structure
+OR
+- Generate React + Tailwind version (dark mode enabled)
+
+IMPORTANT RULES:
+- No fake income claims
+- No “financial freedom” or “quit your job” language
+- Keep copy realistic and trustworthy
+- Designed to convert gym owners, not impress marketers
